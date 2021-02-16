@@ -13,7 +13,7 @@ On his local machine, he will go to the main branch(base branch) and `git pull` 
 Then he will do `git checkout -b user-registration` to create a new branch 'user-registration', which is self-explanatory.
 <br/>
 <br/>
-From now on, he's on his feature branch 'user-registration'. He can git add, git commit whenever he wants to keep track of his work.
+From now on, he's on his feature branch 'user-registration'. He can `git add`, `git commit` whenever he wants to keep track of his work.
 <br/>
 <br/>
 To push his commits to github, he will do `git push origin user-registration`.
